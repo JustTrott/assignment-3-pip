@@ -45,9 +45,8 @@ ehthumbs.db
 Thumbs.db
 
 # Project specific
-data/raw/*.csv
-data/raw/*.txt
-data/enriched/*.csv
+data/raw/*
+data/enriched/*
 *.log
 
 # API keys and secrets

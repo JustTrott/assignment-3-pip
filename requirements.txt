@@ -1,0 +1,6 @@
+beautifulsoup4==4.13.5
+kagglehub==0.3.13
+openai==1.108.1
+pandas==2.3.2
+python-dotenv==1.1.1
+Requests==2.32.5
